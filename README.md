@@ -1,20 +1,20 @@
-# Event Manager - Sistema de Gestão de Eventos e Bilheteria
+# Event Manager - Event and Ticketing Management System
 
-Este é um mini-sistema de gerenciamento de vendas de ingressos para um centro de convenções, desenvolvido como um projeto prático e autoral em Java. O objetivo principal foi consolidar conceitos fundamentais da Orientação a Objetos, gerenciamento de listas dinâmicas e o uso estruturado de enumerações.
+This is a mini ticket sales management system for a convention center, developed as a practical and original project in Java. The main objective was to consolidate core concepts of Object-Oriented Programming (OOP), dynamic list management, and the structured use of enumerations.
 
-##  Conceitos Técnicos Aplicados
+## Applied Technical Concepts
 
-* **Composição de Objetos:** A entidade principal (`Event`) gerencia e se associa a instâncias de `Speaker` (Palestrante) e a uma lista dinâmica de `EventTicket` (Ingressos).
-* **Enumerações Robustas (Enums):** Implementação do `EventStatus` utilizando atributos de código (`int`), construtores privados e encapsulamento de estado.
-* **Manipulação de Coleções:** Uso do laço *for-each* e de listas (`List<EventTicket>`) para processamento e cálculo dinâmico da receita financeira total do evento.
-* **Tratamento e Formatação de Dados:** Uso de `LocalDate` associado ao `DateTimeFormatter` para entrada e saída de dados temporais e uso do `StringBuilder` para otimização da geração do relatório final (cupom fiscal).
+* **Object Composition:** The main entity (`Event`) manages and associates with instances of `Speaker` and a dynamic list of `EventTicket` objects.
+* **Robust Enumerations (Enums):** Implementation of `EventStatus` using custom internal code attributes (`int`), private constructors, and state encapsulation.
+* **Collection Manipulation:** Use of the *for-each* loop and generic lists (`List<EventTicket>`) to handle iterative processing and dynamic calculation of the event's total financial revenue.
+* **Data Handling and Formatting:** Utilization of `LocalDate` combined with `DateTimeFormatter` for robust temporal data input and output, alongside `StringBuilder` to optimize the final report (receipt) generation.
 
-## Tecnologias Utilizadas
+## Tech Stack & Tools
 
-* **Linguagem:** Java (versão 17 ou superior)
+* **Language:** Java 25 (JDK 25)
 * **IDE:** IntelliJ IDEA
 
-## Saída no Console
+## Console Output Example
 
 ```text
 EVENT SUMMARY:
